@@ -1,5 +1,6 @@
 # مصطفى العمروسي · Mostafa El-Amrosy
 
-الموقع الشخصي: [mostaf3m.web.app](https://mostaf3m.web.app)
+طالب في جامعة كفر الشيخ، وبابني مواقع ويب.
+Student at Kafr El-Sheikh University, building websites.
 
-أبني مواقع ويب وتطبيقات ويب.
+الموقع الشخصي: [mostaf3m.web.app](https://mostaf3m.web.app)
